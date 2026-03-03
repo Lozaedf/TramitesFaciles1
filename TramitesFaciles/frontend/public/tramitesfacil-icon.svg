@@ -1,0 +1,6 @@
+<svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TramitesFacil icono modo oscuro blanco">
+  <rect x="16" y="16" width="128" height="128" rx="36" fill="#FFFFFF"/>
+  <rect x="52" y="48" width="56" height="14" rx="5" fill="#0F172A"/>
+  <rect x="72" y="62" width="16" height="52" rx="5" fill="#0F172A"/>
+  <path d="M92 120c22-10 36-30 36-52" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+</svg>
